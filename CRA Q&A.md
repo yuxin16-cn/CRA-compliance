@@ -1,5 +1,5 @@
 
-The European Commission has released an [official Q&A](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act); please refer to the official guidelines for details. The official Q&A is available for download in PDF format. 
+The European Commission has released an [official Q&A](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act)（plus [FAQs on CRA conformity assessment](https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act)）; please refer to the official guidelines for details. The official Q&A is available for download in PDF format. 
 
 The questions answered here address specific concerns raised by industry professionals and manufacturers that I’ve encountered in real-world conversations. I’ve provided these answers based on my own understanding of the subject matter; if you have any corrections, please feel free to submit an issue or contact contact@intentandscope.com .
 
