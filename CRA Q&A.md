@@ -21,9 +21,17 @@ However, if a manufacturer places a product on the market under RED before the C
 * **December 11, 2027**: The CRA becomes fully applicable. Companies must complete risk assessments in accordance with the CRA by this date and immediately address any non-conformities identified during the assessment that are not covered by the RED certificate[^6].
 * **June 11, 2028**: The “bridge” role of the RED certificate as partial evidence of CRA compliance ends. After this date, products must demonstrate compliance solely based on their own CRA assessments.
 
+#### Q03: If my product has multiple functions that fall under different product categories in the CRA Appendix, how should I define the product category?
+The key to determining this lies in the product's core function[^10]. Manufacturers are advised to first establish the product's context and its intended purpose[^7], clarify its form, and define its core function[^10]. Manufactures should then compare this core function with the products listed in Annexes III and IV of the CRA to determine whether it falls under a category specifically named therein[^10].  If a match is found, the product should be assessed according to the conformity assessment pathway specified for that category; otherwise, the Default[^11] pathway should be followed. Products may have multiple functions—comprising a core function plus ancillary functions—and ancillary functions do not affect the classification of the core function[^9]. Ancillary functions neither elevate nor lower the product's classification[^9]. Manufacturers must therefore clearly define the product's core function[^8].
+
 [^1]: [202604 EGDF response on the European Commission's Draft Guidance on the Application of the Cyber Resilience Act (Regulation EU 2024/2847)](https://www.egdf.eu/wp-content/uploads/2026/04/202604-EGDF-response-on-the-European-Commissions-Draft-Guidance-on-the-Application-of-the-Cyber-Resilience-Act-Regulation-EU-2024_2847-2.pdf) (Access time: 2026-12-24 23:16 Beijing Time)
 [^2]: [Political agreement on Cyber Resilience Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_23_6168) (Access time: 2026-12-24 23:17 Beijing Time)
 [^3]: CRA Article 69(1) i.V.m [C/2026/6013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC06013&qid=1798636952588) 247ff.
 [^4]: CRA Article 69(1) i.V.m [C/2026/6013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC06013&qid=1798636952588) 249.
 [^5]: CRA Article 13(2)
 [^6]: [C/2026/6013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC06013&qid=1798636952588) 250
+[^7]: CRA Guidance [C/2026/6013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC06013&qid=1798636952588) §6.1(139)
+[^8]: CRA Guidance [C/2026/6013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC06013&qid=1798636952588) (144)
+[^9]: CRA Guidance [C/2026/6013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC06013&qid=1798636952588) (140,141)
+[^10]: CRA Recital (45), Article 7(1), Article 8(1)
+[^11]: CRA Guidance [C/2026/6013](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC06013&qid=1798636952588) (137)
